@@ -53,8 +53,8 @@ ssh -i chave.pem ubuntu@IP_DA_EC2
 sudo apt-get update && sudo apt-get install -y docker.io docker-compose-v2 git
 sudo usermod -aG docker ubuntu && newgrp docker
 
-git clone https://github.com/LucasPaton/refila-pedidos-aws.git
-cd refila-pedidos-aws
+git clone https://github.com/LucasPaton/gestao-pedidos-aws.git
+cd gestao-pedidos-aws
 cp docker-compose.yml docker-compose.aws.yml   # edite como abaixo
 ```
 
