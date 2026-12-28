@@ -1,7 +1,7 @@
-<p align="center"><img src="docs/banner.svg" width="100%" alt="ReFila: pedidos em fila com novas tentativas e DLQ, prontos para a AWS"></p>
+<p align="center"><img src="docs/banner.svg" width="100%" alt="Gestão de Pedidos com Filas na AWS: pedidos em fila com novas tentativas e DLQ, prontos para a AWS"></p>
 
 <p align="center">
-  <a href="https://github.com/LucasPaton/refila-pedidos-aws/actions/workflows/ci.yml"><img src="https://github.com/LucasPaton/refila-pedidos-aws/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="https://github.com/LucasPaton/gestao-pedidos-aws/actions/workflows/ci.yml"><img src="https://github.com/LucasPaton/gestao-pedidos-aws/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <img src="https://img.shields.io/badge/Python_3.12-0F172A?style=flat-square&logo=python&logoColor=FB923C" alt="Python 3.12">
   <img src="https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=FB923C" alt="FastAPI">
   <img src="https://img.shields.io/badge/PostgreSQL_16-0F172A?style=flat-square&logo=postgresql&logoColor=FB923C" alt="PostgreSQL 16">
@@ -60,8 +60,8 @@ flowchart LR
 Requisito: Docker com Docker Compose.
 
 ```bash
-git clone https://github.com/LucasPaton/refila-pedidos-aws.git
-cd refila-pedidos-aws
+git clone https://github.com/LucasPaton/gestao-pedidos-aws.git
+cd gestao-pedidos-aws
 docker compose up -d --build --wait
 ./scripts/teste_ponta_a_ponta.sh   # precisa de jq
 ```

@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Arquitetura do ReFila: o cliente cria o pedido na API, que grava no PostgreSQL e publica na fila SQS; o worker consome, devolve à fila com backoff em caso de falha e envia para a DLQ após 3 falhas" font-family="-apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif">
-<title>Arquitetura do ReFila: API, fila SQS com novas tentativas, worker e DLQ</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Arquitetura da Gestão de Pedidos com Filas na AWS: o cliente cria o pedido na API, que grava no PostgreSQL e publica na fila SQS; o worker consome, devolve à fila com backoff em caso de falha e envia para a DLQ após 3 falhas" font-family="-apple-system, 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif">
+<title>Arquitetura da Gestão de Pedidos com Filas na AWS: API, fila SQS com novas tentativas, worker e DLQ</title>
 <defs>
   <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#94A3B8"/></marker>
   <marker id="seta-l" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#FB923C"/></marker>
